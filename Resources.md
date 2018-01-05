@@ -12,6 +12,18 @@ Here's a list of useful resources that I consulted in the process of making the 
 - [ ] Skillshare course on [expressive illustration](https://www.skillshare.com/classes/Expressive-Illustration-From-Ideas-to-Execution/748999642?via=custom-lists)
 - [ ] Course on drawing [gestures](https://www.skillshare.com/classes/Art-School-Boot-Camp-Drawing-Dynamic-Gestures/282163110?via=custom-lists)
 - [ ] Course on [coloring line art](https://www.skillshare.com/classes/How-to-colour-line-art-in-Photoshop/1542145167?via=custom-lists) in Photoshop
+- [ ] Yet another Skillshare course on [character illustration](https://www.skillshare.com/classes/Character-Illustration-From-Concept-to-Final-Artwork/1804406070/classroom/discussions?via=search-layout-grid&enrolledRedirect=1)
+
+
+# Character Animation
+
+- [ ] Course on [character animation](https://www.skillshare.com/classes/Rock-Out-with-Character-Animation%21/681263710?via=search-layout-grid)
+- [ ] Character animation [sequences](https://www.skillshare.com/classes/Animating-With-Character-Sequences/1451611942?via=search-layout-grid)
+- [ ] Course on [walk cycles](https://www.skillshare.com/classes/Animating-With-Character-Walk-Cycles/1523416372?via=user-profile)
+- [ ] [puppet tool](https://www.skillshare.com/classes/Puppet-Tool-in-After-Effect/1321406840?via=search-layout-grid)
+- [ ] animate characters with [rigging](https://www.skillshare.com/classes/Animating-With-Character-Rigging/1435213963?via=search-layout-grid)
 
 # General
 - [ ] Tips and tricks to [master illustrator](https://www.skillshare.com/classes/Mastering-Illustrator-10-Tips-Tricks-to-Speed-Up-Your-Workflow/1583544555/classroom/discussions?via=continue-watching&enrolledRedirect=1)
+- [ ] Kadenze course on digital illustration(https://www.kadenze.com/courses/introduction-to-graphic-illustration-v/sessions)
+- Lynda courses on using the Wacom board
