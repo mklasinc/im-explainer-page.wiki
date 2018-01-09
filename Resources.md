@@ -30,3 +30,4 @@ Here's a list of useful resources that I consulted in the process of making the 
 
 # Web Animation
 * overview of [web animation](https://medium.com/@evejweinberg/web-animation-everything-you-need-to-know-in-too-much-detail-91bf5d48f980)
+* [principles](https://designshack.net/articles/graphics/an-introduction-to-animation-in-web-design/) of web animation
