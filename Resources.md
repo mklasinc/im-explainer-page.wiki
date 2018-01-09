@@ -27,3 +27,6 @@ Here's a list of useful resources that I consulted in the process of making the 
 - [ ] Tips and tricks to [master illustrator](https://www.skillshare.com/classes/Mastering-Illustrator-10-Tips-Tricks-to-Speed-Up-Your-Workflow/1583544555/classroom/discussions?via=continue-watching&enrolledRedirect=1)
 - [ ] Kadenze course on digital illustration(https://www.kadenze.com/courses/introduction-to-graphic-illustration-v/sessions)
 - Lynda courses on using the Wacom board
+
+# Web Animation
+* overview of [web animation](https://medium.com/@evejweinberg/web-animation-everything-you-need-to-know-in-too-much-detail-91bf5d48f980)
