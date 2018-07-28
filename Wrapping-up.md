@@ -1,0 +1,1 @@
+This page documents my internal debates about issues related to the explainer page.
